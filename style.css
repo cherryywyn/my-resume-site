@@ -1,0 +1,85 @@
+/* Shared styles for Home, Hobbies and Contact */
+:root {
+  --maroon: #631f38;
+  --paper: #faf7f3;
+  --ink: #2d2328;
+  --border: #e2d6d9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+a { color: var(--maroon); }
+a:focus-visible { outline: 2px solid #9c4365; outline-offset: 4px; }
+
+.container {
+  width: min(100% - 2rem, 60rem);
+  margin-inline: auto;
+}
+
+.site-header { background: #fff; border-bottom: 1px solid var(--border); }
+
+.header-inner, nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-inner { justify-content: space-between; padding-block: 1rem; }
+.brand { font-weight: 750; }
+nav a, .brand { text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
+nav a[aria-current="page"] { font-weight: 700; }
+
+main { padding-block: 2rem; }
+h1, h2 { color: var(--maroon); line-height: 1.15; }
+h1 { font: 600 clamp(2.2rem, 6vw, 4rem)/1.08 Georgia, serif; margin: 0; }
+h2 { margin-top: 0; }
+p { margin: .65rem 0; }
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  background: #f2e6ea;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.intro img { display: block; max-width: 100%; height: auto; border-radius: 50%; }
+.intro p { max-width: 48ch; }
+.role { color: var(--maroon); font-weight: 700; }
+
+.button {
+  display: inline-block;
+  margin-top: .6rem;
+  padding: .55rem 1rem;
+  border-radius: .45rem;
+  color: #fff;
+  background: var(--maroon);
+}
+
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: .8rem; padding: 1.4rem; margin-bottom: 1rem; }
+.card ul { padding-left: 1.35rem; }
+.card li + li { margin-top: .45rem; }
+.page-heading { margin-bottom: 1.5rem; }
+footer { border-top: 1px solid var(--border); padding-block: 1rem 2rem; }
+
+.skip-link { position: absolute; top: .5rem; left: .5rem; transform: translateY(-160%); background: #fff; padding: .5rem; }
+.skip-link:focus { transform: translateY(0); }
+
+@media (max-width: 36rem) {
+  .intro, .columns { grid-template-columns: 1fr; }
+  .intro img { width: 8rem; }
+  .columns { gap: 0; }
+}
