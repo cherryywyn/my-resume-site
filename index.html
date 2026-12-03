@@ -3,54 +3,168 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Amani Syakirah</title>
+  <title>Resume | Amani Syakirah</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">Amani Syakirah</a>
-      <nav aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="hobbies.html">Hobbies</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
-  <main class="container" id="main">
-<section class="intro" aria-labelledby="name">
-  <div>
-    <p class="role">Linguistics and Information Technology Student</p>
-    <h1 id="name">Nur Amani Syakirah binti Abd. Ghani</h1>
-    <p>I study at Universiti Utara Malaysia. I am interested in how language and technology can make learning materials easier to use.</p>
-    <a class="button" href="contact.html">Get in touch</a>
+<body class="resume-page" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">Amani Syakirah</a>
+    <nav aria-label="Resume navigation">
+      <a href="#top" aria-current="page">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-  <img src="profile.svg" alt="Profile illustration with the initials NA" width="176" height="176">
-</section>
-<div class="columns">
-  <section class="card">
-    <h2>Education</h2>
-    <p><strong>Universiti Utara Malaysia</strong></p>
-    <p>Bachelor of Linguistics and Information Technology</p>
+</header>
+
+<main id="main">
+  <section class="profile-band" aria-labelledby="profile-name">
+    <div class="container profile-layout">
+      <div>
+        <p class="role">Linguistics and Information Technology Student</p>
+        <h1 id="profile-name">Nur Amani Syakirah binti Abd. Ghani</h1>
+        <p class="profile-summary">
+          I study at Universiti Utara Malaysia. My work combines language
+          analysis, programming and digital learning. For my final-year
+          project, I developed Kiase, a bilingual learning application for
+          Malay proverbs and English idioms.
+        </p>
+        <div class="profile-actions">
+          <a class="button" href="#projects">View projects</a>
+          <a href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <figure class="photo-frame">
+        <img src="profile.png" alt="Portrait of Amani Syakirah"
+             width="300" height="375">
+      </figure>
+    </div>
   </section>
-  <section class="card">
-    <h2>Skills</h2>
-    <ul>
-      <li>HTML and CSS</li>
-      <li>Python and SQL</li>
-      <li>Corpus analysis and text classification</li>
-    </ul>
-  </section>
-</div>
-<section class="card">
-  <h2>Projects</h2>
-  <ul>
-    <li><strong>Kiase</strong> — A bilingual learning project for Malay proverbs and English idioms.</li>
-    <li><strong>Sentiment analysis</strong> — A Python project that compares text classification models.</li>
-  </ul>
-</section>
-  </main>
-  <footer class="container">Nur Amani Syakirah binti Abd. Ghani</footer>
+
+  <div class="container resume-content">
+    <div class="overview-grid">
+      <section class="card education-panel" id="education">
+        <h2>Education</h2>
+        <h3>Universiti Utara Malaysia</h3>
+        <p>Bachelor of Linguistics and Information Technology</p>
+        <p><strong>Selected coursework</strong></p>
+        <ul>
+          <li>Natural Language Processing and Corpus Management</li>
+          <li>Database Management Systems and Web Engineering</li>
+          <li>Software Testing and Quality Assurance</li>
+        </ul>
+      </section>
+
+      <section class="card skills-panel" id="skills">
+        <h2>Skills</h2>
+        <ul>
+          <li><strong>Programming and databases</strong> — Python, SQL and PostgreSQL</li>
+          <li><strong>Web development</strong> — HTML, CSS and Streamlit</li>
+          <li><strong>Natural language processing</strong> — TF-IDF, sentiment classification and model evaluation</li>
+          <li><strong>Corpus analysis</strong> — AntConc, concordance analysis and part-of-speech tagging</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="resume-section" id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="card project-card">
+          <p class="entry-type">Final-Year Project</p>
+          <h3>Kiase</h3>
+          <p>
+            Developed a bilingual application for Year 4 to Year 6 pupils
+            to explore Malay proverbs and English idioms through examples,
+            search filters and quizzes.
+          </p>
+        </article>
+
+        <article class="card project-card">
+          <p class="entry-type">Natural Language Processing</p>
+          <h3>Sentiment Classification</h3>
+          <p>
+            Used TF-IDF to represent 3,000 labelled sentences from IMDb,
+            Amazon and Yelp. Compared Logistic Regression with a
+            Multinomial Naive Bayes baseline.
+          </p>
+        </article>
+
+        <article class="card project-card">
+          <p class="entry-type">Corpus Management</p>
+          <h3>Malay Corpus Analysis</h3>
+          <p>
+            Analysed UUM working papers using part-of-speech tagging.
+            Used AntConc to inspect word frequencies and examples in context.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume-section" id="experience">
+      <h2>Leadership &amp; Experience</h2>
+      <div class="card">
+        <article class="entry">
+          <h3>Deputy President, JKPSRSKB INASIS Sime Darby</h3>
+          <p class="entry-type">Universiti Utara Malaysia · 2026</p>
+          <p>Helped coordinate residential college activities and committee responsibilities.</p>
+        </article>
+        <article class="entry">
+          <h3>Invitations and External Relations, PESKON 39</h3>
+          <p class="entry-type">Universiti Utara Malaysia · 2026</p>
+          <p>Coordinated invitations, followed up on responses and supported invited artists during the event.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume-section" id="achievements">
+      <h2>Achievements</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Dean’s List</strong> — Achieved a GPA of 3.73 in Semester 5.</li>
+          <li>
+            <strong>International Mobility</strong> — Represented Universiti
+            Utara Malaysia in an outbound mobility programme at Universitas
+            Swadaya Gunung Jati in Cirebon, Indonesia, in November 2026.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume-section" id="hobbies">
+      <h2>Hobbies</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Collecting hand fans</strong> — I enjoy finding different patterns and designs.</li>
+          <li><strong>Exploring languages</strong> — I like noticing how expressions vary across languages.</li>
+          <li><strong>Travelling</strong> — I enjoy learning about local customs and traditions.</li>
+        </ul>
+        <p><a href="hobbies.html">Open the Hobbies page</a></p>
+      </div>
+    </section>
+
+    <section class="resume-section" id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Get in touch about academic projects or collaborations.</p>
+        <ul class="contact-links">
+          <li><a href="mailto:amanisyakirah99@gmail.com">Email me</a></li>
+          <li><a href="https://www.linkedin.com/in/USERNAME-AMANI/">LinkedIn</a></li>
+        </ul>
+        <p><a href="contact.html">Open the Contact page</a></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="container">
+  <span>Nur Amani Syakirah binti Abd. Ghani</span>
+  <a href="#top">Back to top</a>
+</footer>
 </body>
 </html>
